@@ -1,0 +1,265 @@
+GET http://127.0.0.1:8000/api/orders/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTE3MTA1LCJpYXQiOjE3ODI5MTY4MDUsImp0aSI6IjJiZmEzZTRmNTY1NzRkNmNiNTc1MWYzYzNmYjJhYTFkIiwidXNlcl9pZCI6IjEifQ.JBvdiF29IvCCk2Ipf1VynzS_Ogsz0ocGpjsh5i93YmA
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T192931.401.json
+
+###
+
+GET http://127.0.0.1:8000/api/orders/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTIwNjE0LCJpYXQiOjE3ODI5MjAzMTQsImp0aSI6IjEwYWVmODA0OTliZDQ1Zjk4MzMxZTM2Y2RiMTc5ODQ5IiwidXNlcl9pZCI6IjIifQ.s_w3gCxBV2MDIU1TX0gd0S7dfTeTuhwkCDsiPu44sgw
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T192859.401.json
+
+###
+
+POST http://127.0.0.1:8000/api/orders/create/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTIwNjE0LCJpYXQiOjE3ODI5MjAzMTQsImp0aSI6IjEwYWVmODA0OTliZDQ1Zjk4MzMxZTM2Y2RiMTc5ODQ5IiwidXNlcl9pZCI6IjIifQ.s_w3gCxBV2MDIU1TX0gd0S7dfTeTuhwkCDsiPu44sgw
+Content-Type: application/json
+Content-Length: 17
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "prompt": 1
+}
+
+<> 2026-07-01T192821.401.json
+
+###
+
+POST http://127.0.0.1:8000/api/orders/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTIwNjE0LCJpYXQiOjE3ODI5MjAzMTQsImp0aSI6IjEwYWVmODA0OTliZDQ1Zjk4MzMxZTM2Y2RiMTc5ODQ5IiwidXNlcl9pZCI6IjIifQ.s_w3gCxBV2MDIU1TX0gd0S7dfTeTuhwkCDsiPu44sgw
+Content-Type: application/json
+Content-Length: 17
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "prompt": 1
+}
+
+<> 2026-07-01T191119.201.json
+
+###
+
+POST http://127.0.0.1:8000/api/accounts/register/
+Content-Type: application/json
+Content-Length: 73
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+"username": "dina",
+"email": "dinawmin@gmail.com",
+"password": "avin8998"
+
+<> 2026-07-01T190718.400.json
+
+###
+
+POST http://127.0.0.1:8000/api/accounts/register/
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2026-07-01T190646.400.json
+
+###
+
+POST http://127.0.0.1:8000/api/orders/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTE3MTA1LCJpYXQiOjE3ODI5MTY4MDUsImp0aSI6IjJiZmEzZTRmNTY1NzRkNmNiNTc1MWYzYzNmYjJhYTFkIiwidXNlcl9pZCI6IjEifQ.JBvdiF29IvCCk2Ipf1VynzS_Ogsz0ocGpjsh5i93YmA
+Content-Type: application/json
+Content-Length: 17
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "prompt": 1
+}
+
+<> 2026-07-01T190221.401.json
+
+###
+
+GET http://127.0.0.1:8000/api/prompts/?ordering=-price
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T182117.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/prompts/?ordering=price
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T182105.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/prompts/?category=1
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T182048.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/prompts/?search=edede
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T182032.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/prompts/
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T181718.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/prompts/edede/
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T181628.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/prompts/
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T181522.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/accounts/profile/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTE3MTA1LCJpYXQiOjE3ODI5MTY4MDUsImp0aSI6IjJiZmEzZTRmNTY1NzRkNmNiNTc1MWYzYzNmYjJhYTFkIiwidXNlcl9pZCI6IjEifQ.JBvdiF29IvCCk2Ipf1VynzS_Ogsz0ocGpjsh5i93YmA
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-07-01T181113.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+Content-Length: 51
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "admin",
+  "password": "avin8998"
+}
+
+<> 2026-07-01T181005.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+Content-Length: 52
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "admin",
+  "password": "avin8998."
+}
+
+<> 2026-07-01T180956.401.json
+
+###
+
+POST http://127.0.0.1:8000/api/token/
+Content-Type: application/json
+Content-Length: 50
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "dina",
+  "password": "avin8998"
+}
+
+<> 2026-07-01T180935.401.json
+
+###
+
+POST http://127.0.0.1:8000/api/accounts/register/
+Content-Type: application/json
+Content-Length: 83
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "dina",
+  "email": "dinawmin@gmail.com",
+  "password": "avin8998"
+}
+
+<> 2026-07-01T180859.400.json
+
+###
+
+POST http://127.0.0.1:8000/api/accounts/register/
+Content-Type: application/json
+Content-Length: 78
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "avin",
+  "email": "avin@test.com",
+  "password": "12345678"
+}
+
+<> 2026-07-01T180644.400.json
+
+###
+
+POST http://127.0.0.1:8000/api/accounts/register/
+Content-Type: application/json
+Content-Length: 78
+User-Agent: IntelliJ HTTP Client/PyCharm 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "avin",
+  "email": "avin@test.com",
+  "password": "12345678"
+}
+
+<> 2026-07-01T180639.400.json
+
+###
+

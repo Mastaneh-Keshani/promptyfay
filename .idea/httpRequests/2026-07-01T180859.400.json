@@ -1,0 +1,8 @@
+{
+  "username": [
+    "A user with that username already exists."
+  ],
+  "email": [
+    "user with this email already exists."
+  ]
+}

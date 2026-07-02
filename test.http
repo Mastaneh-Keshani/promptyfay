@@ -1,0 +1,58 @@
+#POST http://127.0.0.1:8000/api/accounts/register/
+#Content-Type: application/json
+#
+#{
+#  "username": "dina",
+#  "email": "dinawmin@gmail.com",
+#  "password": "avin8998"
+#}
+
+#POST http://127.0.0.1:8000/api/token/
+#Content-Type: application/json
+#
+#{
+#  "username": "admin",
+#  "password": "avin8998"
+#}
+
+#GET http://127.0.0.1:8000/api/accounts/profile/
+#Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTE3MTA1LCJpYXQiOjE3ODI5MTY4MDUsImp0aSI6IjJiZmEzZTRmNTY1NzRkNmNiNTc1MWYzYzNmYjJhYTFkIiwidXNlcl9pZCI6IjEifQ.JBvdiF29IvCCk2Ipf1VynzS_Ogsz0ocGpjsh5i93YmA
+
+
+
+#GET http://127.0.0.1:8000/api/prompts/
+
+
+#GET http://127.0.0.1:8000/api/prompts/edede/
+
+#GET http://127.0.0.1:8000/api/prompts/
+
+
+#GET http://127.0.0.1:8000/api/prompts/?search=edede
+
+#GET http://127.0.0.1:8000/api/prompts/?category=1
+
+
+#GET http://127.0.0.1:8000/api/prompts/?ordering=price
+
+
+#GET http://127.0.0.1:8000/api/prompts/?ordering=-price
+#
+#POST http://127.0.0.1:8000/api/orders/
+#Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTIwNjE0LCJpYXQiOjE3ODI5MjAzMTQsImp0aSI6IjEwYWVmODA0OTliZDQ1Zjk4MzMxZTM2Y2RiMTc5ODQ5IiwidXNlcl9pZCI6IjIifQ.s_w3gCxBV2MDIU1TX0gd0S7dfTeTuhwkCDsiPu44sgw
+#Content-Type: application/json
+#
+#{
+#  "prompt": 1
+#}
+
+#POST http://127.0.0.1:8000/api/orders/create/
+#Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTIwNjE0LCJpYXQiOjE3ODI5MjAzMTQsImp0aSI6IjEwYWVmODA0OTliZDQ1Zjk4MzMxZTM2Y2RiMTc5ODQ5IiwidXNlcl9pZCI6IjIifQ.s_w3gCxBV2MDIU1TX0gd0S7dfTeTuhwkCDsiPu44sgw
+#Content-Type: application/json
+#
+#{
+#  "prompt": 1
+#}
+
+#GET http://127.0.0.1:8000/api/orders/
+#Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgyOTE3MTA1LCJpYXQiOjE3ODI5MTY4MDUsImp0aSI6IjJiZmEzZTRmNTY1NzRkNmNiNTc1MWYzYzNmYjJhYTFkIiwidXNlcl9pZCI6IjEifQ.JBvdiF29IvCCk2Ipf1VynzS_Ogsz0ocGpjsh5i93YmA

@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "price": 20,
+  "status": "pending",
+  "created_at": "2026-07-01T15:41:19.470643Z",
+  "updated_at": "2026-07-01T15:41:19.470657Z",
+  "user": 2,
+  "prompt": 1
+}
